@@ -1,6 +1,6 @@
 # Creative Plugins · The Irum Studio
 
-[English](README.md) · [MCP bundle](https://github.com/TheIrumStudio/creative-plugins/releases/download/v1.1.0/irum-creative-mcp.mcpb) · [License](LICENSE) · [Commercial use](COMMERCIAL.md)
+[English](README.md) · [MCP bundle](https://github.com/TheIrumStudio/creative-plugins/releases/download/v1.1.0/irum-creative-mcp.mcpb) · [License](LICENSE) · [Commercial use](COMMERCIAL.md) · [작품과 요청 예시](https://theirumstudio.github.io/creative-plugins/) · [MCP Registry](https://registry.modelcontextprotocol.io/?q=irum-creative-mcp)
 
 **플러그인 4개, 스킬 5개.** Blender에서 만든 배를 바다에 띄우거나 입자 전시실에 올려 보세요. WebGL 애니메이션은 무음 영상으로 렌더링할 수 있습니다.
 

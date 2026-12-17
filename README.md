@@ -1,6 +1,6 @@
 # Creative Plugins · The Irum Studio
 
-[한국어](README.ko.md) · [MCP bundle](https://github.com/TheIrumStudio/creative-plugins/releases/download/v1.1.0/irum-creative-mcp.mcpb) · [License](LICENSE) · [Commercial use](COMMERCIAL.md)
+[한국어](README.ko.md) · [MCP bundle](https://github.com/TheIrumStudio/creative-plugins/releases/download/v1.1.0/irum-creative-mcp.mcpb) · [License](LICENSE) · [Commercial use](COMMERCIAL.md) · [Gallery and prompts](https://theirumstudio.github.io/creative-plugins/) · [MCP Registry](https://registry.modelcontextprotocol.io/?q=irum-creative-mcp)
 
 **Four plugins, five skills.** Build a ship in Blender, put it to sea, or make it the centerpiece of a particle gallery. Render a WebGL animation to a silent film.
 
