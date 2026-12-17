@@ -1,0 +1,56 @@
+{
+  "name": "theirumstudio",
+  "interface": {
+    "displayName": "The Irum Studio"
+  },
+  "plugins": [
+    {
+      "name": "particle-studio",
+      "source": {
+        "source": "local",
+        "path": "./plugins/particle-studio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "ocean-forge",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ocean-forge"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "webgl-cinematic",
+      "source": {
+        "source": "local",
+        "path": "./plugins/webgl-cinematic"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "blender-procedural",
+      "source": {
+        "source": "local",
+        "path": "./plugins/blender-procedural"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

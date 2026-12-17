@@ -1,0 +1,35 @@
+{
+  "manifest_version": "0.3",
+  "name": "irum-creative-mcp",
+  "display_name": "Irum Creative Skills",
+  "version": "1.1.0",
+  "description": "Search five Blender, WebGL, ocean and VFX workflows and get bilingual project briefs offline.",
+  "author": {
+    "name": "The Irum Studio Co., Ltd.",
+    "email": "support@theirumstudio.com",
+    "url": "https://theirumstudio.com/"
+  },
+  "homepage": "https://github.com/TheIrumStudio/creative-plugins",
+  "icon": "studio.png",
+  "license": "LicenseRef-TheIrumStudio-Noncommercial-1.0",
+  "server": {
+    "type": "node",
+    "entry_point": "server.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/server.mjs"
+      ]
+    }
+  },
+  "tools": [
+    {
+      "name": "find_creative_skill",
+      "description": "Find workflows in Korean or English."
+    },
+    {
+      "name": "get_creative_brief",
+      "description": "Get a workflow brief, source links, requirements and examples."
+    }
+  ]
+}

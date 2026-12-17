@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.TheIrumStudio/irum-creative-mcp",
+  "description": "Search five Blender, WebGL, ocean and VFX workflows and get bilingual project briefs offline.",
+  "version": "1.1.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/TheIrumStudio/creative-plugins/releases/download/v1.1.0/irum-creative-mcp.mcpb",
+      "fileSha256": "31ebe7ec4d16b05bd4d6c6cd5fc96669941b766ee4d24e8f4b333dcdf06201c4",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "title": "Irum Creative Skills",
+  "repository": {
+    "url": "https://github.com/TheIrumStudio/creative-plugins",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/TheIrumStudio/creative-plugins"
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "blender-procedural",
+  "version": "1.1.0",
+  "description": "Generate editable hard-surface 3D assets from a design brief with Blender Python. Export a Blender scene, a static GLB and a mesh report. Free for noncommercial use. Commercial use requires a paid license.",
+  "author": {
+    "name": "The Irum Studio Co., Ltd.",
+    "email": "support@theirumstudio.com",
+    "url": "https://theirumstudio.com/"
+  },
+  "homepage": "https://github.com/TheIrumStudio/blender-procedural",
+  "repository": "https://github.com/TheIrumStudio/blender-procedural",
+  "license": "LicenseRef-TheIrumStudio-Noncommercial-1.0",
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "claude-code-plugin",
+    "codex-plugin",
+    "codex-skill",
+    "gemini-cli-extension",
+    "antigravity-plugin",
+    "github-copilot",
+    "cursor-skills",
+    "blender",
+    "bpy",
+    "glb",
+    "gltf",
+    "procedural-modeling",
+    "python"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Blender Procedural",
+        "shortDescription": "Model with Blender Python",
+        "longDescription": "Generate editable hard-surface 3D assets from a design brief with Blender Python. Export a Blender scene, a static GLB and a mesh report. Free for noncommercial use. Commercial use requires a paid license. Blender 5.2 with the glTF exporter on PATH. Static models.",
+        "developerName": "The Irum Studio Co., Ltd.",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://github.com/TheIrumStudio/blender-procedural",
+        "supportURL": "https://github.com/TheIrumStudio/blender-procedural/issues",
+        "termsOfServiceURL": "https://github.com/TheIrumStudio/blender-procedural/blob/main/LICENSE",
+        "defaultPrompt": [
+          "Create a harbour beacon in Blender and export a GLB."
+        ],
+        "logo": "./assets/studio.png",
+        "composerIcon": "./assets/studio.png"
+      }
+    }
+  }
+}

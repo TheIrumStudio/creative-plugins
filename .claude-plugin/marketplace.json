@@ -1,0 +1,37 @@
+{
+  "name": "theirumstudio",
+  "owner": {
+    "name": "The Irum Studio Co., Ltd.",
+    "email": "support@theirumstudio.com"
+  },
+  "metadata": {
+    "description": "Creative coding tools for Blender, Three.js and WebGL.",
+    "version": "1.1.0"
+  },
+  "plugins": [
+    {
+      "name": "particle-studio",
+      "source": "./plugins/particle-studio",
+      "description": "Turn a static GLB into a morphing point cloud, light a Three.js gallery or design a procedural spell effect. Free for noncommercial use. Commercial use requires a paid license.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "ocean-forge",
+      "source": "./plugins/ocean-forge",
+      "description": "Build an offline Three.js ocean with FFT waves, ship motion, spray and wake. Fit a static boat GLB to the waterline. Free for noncommercial use. Commercial use requires a paid license.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "webgl-cinematic",
+      "source": "./plugins/webgl-cinematic",
+      "description": "Render a WebGL canvas at fixed time steps with camera cuts, proof frames and silent H.264 export. Free for noncommercial use. Commercial use requires a paid license.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "blender-procedural",
+      "source": "./plugins/blender-procedural",
+      "description": "Generate editable hard-surface 3D assets from a design brief with Blender Python. Export a Blender scene, a static GLB and a mesh report. Free for noncommercial use. Commercial use requires a paid license.",
+      "version": "1.1.0"
+    }
+  ]
+}

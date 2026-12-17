@@ -1,0 +1,25 @@
+# The Irum Studio · Creative Plugins
+
+> Four creative coding plugins and five Agent Skills. English and Korean examples.
+
+## Skills
+
+- [particle-studio-site](https://github.com/TheIrumStudio/particle-studio/blob/v1.1.0/skills/particle-studio-site/SKILL.md): Build a particle gallery from a static model. 기본 매듭을 사용해 로컬 갤러리를 만들어 줘. 5번 장면은 구릿빛 입자로 바꾸고 전환을 3초로 맞춰. Preview.html을 만들고 1440px와 390px 폭에서 형태가 잘 보이는지 확인해 줘.
+
+- [3d-effect-vfx](https://github.com/TheIrumStudio/particle-studio/blob/v1.1.0/skills/3d-effect-vfx/SKILL.md): Build and inspect procedural 3D game effects. 연꽃 이펙트를 WebGL 플레이어로 만들어 줘. 2.83초에서 멈추고 위와 옆에서 꽃잎 겹침을 확인한 뒤 Studio.html을 전달해 줘.
+
+- [ocean-forge](https://github.com/TheIrumStudio/ocean-forge/blob/v1.1.0/skills/ocean-forge/SKILL.md): Fit a ship to FFT waves and render an offline sea. 기본 조사선 해무 07로 노을 항해 장면을 만들어 줘. 파도는 0.8, 항적은 0.6으로 맞춰. 수면 위치를 확인하고 오프라인 HTML을 전달해 줘.
+
+- [webgl-cinematic](https://github.com/TheIrumStudio/webgl-cinematic/blob/v1.1.0/skills/webgl-cinematic/SKILL.md): Export fixed-step WebGL animation as a silent MP4. 기본 Meridian을 1280×720, 30fps로 8초간 렌더링해 줘. ffprobe로 240프레임인지 확인하고 무음 MP4와 검수 이미지 3장을 전달해 줘.
+
+- [blender-procedural](https://github.com/TheIrumStudio/blender-procedural/blob/v1.1.0/skills/blender-procedural/SKILL.md): Generate editable Blender models and validate GLB. 기본 해무 조사선을 새 폴더에 생성해 줘. model.blend, model.glb, report.json을 전달하고 메시 그룹 8개와 삼각형 48,992개인지 확인해 줘.
+
+## Install and license
+
+- [Claude Code, Codex, Copilot, Gemini CLI and Antigravity](https://github.com/TheIrumStudio/creative-plugins)
+
+- [MCP connector](https://github.com/TheIrumStudio/creative-plugins/tree/main/connector)
+
+- [Noncommercial license](https://github.com/TheIrumStudio/creative-plugins/blob/main/LICENSE)
+
+- [Paid commercial licensing](https://github.com/TheIrumStudio/creative-plugins/blob/main/COMMERCIAL.md)

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Procedural"
+  short_description: "Generate editable Blender models and validate GLB"
+  default_prompt: "$blender-procedural Build the included Haemu research vessel in a fresh output directory. Deliver model.blend, model.glb and report.json. Check for eight mesh groups and 48,992 triangles."

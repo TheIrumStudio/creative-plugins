@@ -1,0 +1,27 @@
+{
+  "materials": {"ink":"193247", "enamel":"f1ead9", "orange":"df5229", "lens":"ffcd66"},
+  "groups": {
+    "01 Foundation": [
+      {"shape":"box","material":"ink","args":[[0,0,0.15],[3.2,3.2,0.3],0.38]},
+      {"shape":"box","material":"orange","args":[[-1.1,-1.1,0.37],[0.28,0.28,0.14],0.03],"repeat":[2,[2.2,0,0]]},
+      {"shape":"box","material":"orange","args":[[-1.1,1.1,0.37],[0.28,0.28,0.14],0.03],"repeat":[2,[2.2,0,0]]}
+    ],
+    "02 Pylon": [
+      {"shape":"loft","material":"enamel","args":[[
+        [[-0.97,-0.97,0.3],[0.97,-0.97,0.3],[0.97,0.97,0.3],[-0.97,0.97,0.3]],
+        [[-0.56,-0.56,3.9],[0.56,-0.56,3.9],[0.56,0.56,3.9],[-0.56,0.56,3.9]]
+      ]]},
+      {"shape":"beam","material":"ink","args":[[0,0,3.9],[0,0,4.2],0.86,1.34]},
+      {"shape":"beam","material":"orange","args":[[0,0,4.2],[0,0,4.45],1.34,1.34]}
+    ],
+    "03 Lantern": [
+      {"shape":"beam","material":"ink","args":[[0,0,4.45],[0,0,4.68],0.52,0.41]},
+      {"shape":"ellipsoid","material":"lens","args":[[0,0,5.21],[0.53,0.53,0.65]]},
+      {"shape":"ring","material":"ink","args":[[0,0,4.63],0.82,0.04,2],"repeat":[4,[0,0,0.38]]},
+      {"shape":"beam","material":"ink","args":[[-0.58,-0.58,4.45],[-0.58,-0.58,5.97],0.05,0.05],"repeat":[2,[1.16,0,0]]},
+      {"shape":"beam","material":"ink","args":[[-0.58,0.58,4.45],[-0.58,0.58,5.97],0.05,0.05],"repeat":[2,[1.16,0,0]]},
+      {"shape":"beam","material":"orange","args":[[0,0,5.95],[0,0,6.55],1.16,0.15]},
+      {"shape":"ellipsoid","material":"ink","args":[[0,0,6.65],[0.17,0.17,0.24]]}
+    ]
+  }
+}
