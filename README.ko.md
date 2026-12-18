@@ -75,3 +75,5 @@ Claude Code에서는 `/particle-studio:3d-effect-vfx`, Codex에서는 `$3d-effec
 ## 이용 조건
 
 스튜디오 원본은 [비영리 이용 무료](LICENSE)입니다. 영리 이용 전 [유료 서면 계약](COMMERCIAL.md)이 필요합니다. 각 플러그인에 별도 전문과 제3자 고지를 포함했습니다. 카탈로그는 플러그인별 1.1.0 버전을 담고 있습니다. · [support@theirumstudio.com](mailto:support@theirumstudio.com)
+
+상업 이용 문의와 이용 등록(선택): [theirumstudio.com/license](https://theirumstudio.com/license/)
