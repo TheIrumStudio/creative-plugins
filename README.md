@@ -75,3 +75,5 @@ Ask “Use find_creative_skill to find a wave workflow, then get_creative_brief 
 ## Terms
 
 The studio’s original materials are [free for noncommercial use](LICENSE). Commercial work requires a [paid written agreement](COMMERCIAL.md) in advance. Each plugin includes its own terms and third-party notices. The catalog bundles version 1.1.0 of each plugin. · [support@theirumstudio.com](mailto:support@theirumstudio.com)
+
+Commercial license inquiries and optional use registration: [theirumstudio.com/license](https://theirumstudio.com/license/en/)
