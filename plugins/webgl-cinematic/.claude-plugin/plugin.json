@@ -1,5 +1,6 @@
 {
   "name": "webgl-cinematic",
+  "displayName": "WebGL Cinematic",
   "version": "1.1.0",
   "description": "Render a WebGL canvas at fixed time steps with camera cuts, proof frames and silent H.264 export. Free for noncommercial use. Commercial use requires a paid license.",
   "author": {
@@ -10,6 +11,9 @@
   "homepage": "https://github.com/TheIrumStudio/webgl-cinematic",
   "repository": "https://github.com/TheIrumStudio/webgl-cinematic",
   "license": "LicenseRef-TheIrumStudio-Noncommercial-1.0",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/TheIrumStudio/webgl-cinematic#readme",
+  "supportUrl": "https://github.com/TheIrumStudio/webgl-cinematic/issues",
   "keywords": [
     "agent-skills",
     "claude-code",
