@@ -1,5 +1,6 @@
 {
   "name": "particle-studio",
+  "displayName": "Particle Studio",
   "version": "1.1.0",
   "description": "Turn a static GLB into a morphing point cloud, light a Three.js gallery or design a procedural spell effect. Free for noncommercial use. Commercial use requires a paid license.",
   "author": {
@@ -10,6 +11,9 @@
   "homepage": "https://github.com/TheIrumStudio/particle-studio",
   "repository": "https://github.com/TheIrumStudio/particle-studio",
   "license": "LicenseRef-TheIrumStudio-Noncommercial-1.0",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/TheIrumStudio/particle-studio#readme",
+  "supportUrl": "https://github.com/TheIrumStudio/particle-studio/issues",
   "keywords": [
     "agent-skills",
     "claude-code",
