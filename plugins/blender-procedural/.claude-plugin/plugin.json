@@ -1,5 +1,6 @@
 {
   "name": "blender-procedural",
+  "displayName": "Blender Procedural",
   "version": "1.1.0",
   "description": "Generate editable hard-surface 3D assets from a design brief with Blender Python. Export a Blender scene, a static GLB and a mesh report. Free for noncommercial use. Commercial use requires a paid license.",
   "author": {
@@ -10,6 +11,9 @@
   "homepage": "https://github.com/TheIrumStudio/blender-procedural",
   "repository": "https://github.com/TheIrumStudio/blender-procedural",
   "license": "LicenseRef-TheIrumStudio-Noncommercial-1.0",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/TheIrumStudio/blender-procedural#readme",
+  "supportUrl": "https://github.com/TheIrumStudio/blender-procedural/issues",
   "keywords": [
     "agent-skills",
     "claude-code",
