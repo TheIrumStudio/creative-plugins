@@ -1,5 +1,6 @@
 {
   "name": "ocean-forge",
+  "displayName": "Ocean Forge",
   "version": "1.1.0",
   "description": "Build an offline Three.js ocean with FFT waves, ship motion, spray and wake. Fit a static boat GLB to the waterline. Free for noncommercial use. Commercial use requires a paid license.",
   "author": {
@@ -10,6 +11,9 @@
   "homepage": "https://github.com/TheIrumStudio/ocean-forge",
   "repository": "https://github.com/TheIrumStudio/ocean-forge",
   "license": "LicenseRef-TheIrumStudio-Noncommercial-1.0",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/TheIrumStudio/ocean-forge#readme",
+  "supportUrl": "https://github.com/TheIrumStudio/ocean-forge/issues",
   "keywords": [
     "agent-skills",
     "claude-code",
